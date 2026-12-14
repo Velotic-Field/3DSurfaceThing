@@ -1,0 +1,5 @@
+# Preserve the formatting of the imported upstream snapshots.
+extensions/** whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+extensions/**/*.js text eol=lf
+extensions/**/*.css text eol=lf
+extensions/**/*.xml text eol=lf
